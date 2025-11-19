@@ -1,0 +1,171 @@
+/* Fuente y fondo general */
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #e9f7fd;  /* Fondo suave, azul claro */
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    background-color: #ff6f61;  /* Fondo de encabezado color coral */
+    color: white;
+    text-align: center;
+    padding: 30px 0;
+    border-bottom: 5px solid #ff5c46; /* Borde inferior con otro tono de coral */
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.8em;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2); /* Sombra sutil al texto */
+}
+
+/* Navegación */
+nav {
+    background-color: #ff5c46;  /* Fondo de navegación color coral oscuro */
+    padding: 12px 0;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 0;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+nav a:hover {
+    color: #fff4e6;  /* Color suave al pasar el ratón */
+    text-decoration: underline;
+}
+
+/* Contenido principal */
+main {
+    max-width: 1100px;
+    margin: 20px auto;
+    padding: 0 25px;
+    background-color: #ffffff;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+    border-radius: 10px;
+    border: 1px solid #ddd; /* Borde gris sutil */
+}
+
+/* Secciones */
+section {
+    padding: 30px;
+    margin-bottom: 35px;
+    border-radius: 8px;
+    background-color: #f8f8f8;  /* Fondo claro para las secciones */
+    border: 1px solid #ddd;
+    transition: background-color 0.3s ease;
+}
+
+section:hover {
+    background-color: #ffe4e1; /* Efecto hover de color suave al pasar el ratón */
+}
+
+section h2 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    color: #ff6f61; /* Título en color coral */
+}
+
+/* Imágenes de la galería */
+section img {
+    margin-right: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+section img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 12px rgba(0, 0, 0, 0.2); /* Sombra al pasar el ratón */
+}
+
+/* Listas en secciones */
+ul {
+    padding-left: 20px;
+    list-style-type: square;
+}
+
+ul li {
+    margin-bottom: 10px;
+    color: #555;
+}
+
+/* Pie de página */
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    position: relative;
+    bottom: 0;
+    width: 100%;
+    border-top: 5px solid #ff6f61;  /* Borde superior color coral */
+}
+
+footer p {
+    margin: 0;
+    font-size: 1.1em;
+}
+
+/* Estilos para enlaces en la sección de enlaces */
+a {
+    text-decoration: none;
+    color: #ff6f61;  /* Color coral */
+}
+
+a:hover {
+    color: #ff5c46; /* Tono más oscuro de coral */
+    font-weight: bold;
+}
+
+/* Agregar más altura a las secciones para la navegación */
+section {
+    min-height: 400px;  /* Aseguramos que las secciones sean suficientemente altas */
+}
+
+/* Estilos para los enlaces */
+a {
+    text-decoration: none;
+    color: #ff6f61; /* Color coral */
+}
+
+a:hover {
+    color: #333;
+    font-weight: bold;
+}
+
+/* Ajuste para pantallas más pequeñas */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        margin-bottom: 12px;
+    }
+
+    section img {
+        width: 100%; /* Imágenes a tamaño completo en pantallas pequeñas */
+    }
+
+    main {
+        padding: 10px;
+    }
+}
